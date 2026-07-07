@@ -1,0 +1,18 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Claude Code (configurações locais/específicas da máquina)
+.claude/settings.local.json
+
+# Dependências (caso ferramentas de build/lint sejam adicionadas no futuro)
+node_modules/
+
+# Logs
+*.log
